@@ -387,6 +387,18 @@ class PokeBattle_Battler
             # Trigger avatar AI
             @bossAI.onDestroyed(self, battle) if boss?
         end
+        if hasActiveAbility?(:SPIRITOFADVENTURE, true) &&
+                countsAs?(:ADVENTAWK) &&
+                @form == 0
+            showMyAbilitySplash(:SPIRITOFADVENTURE)
+            self.hp = @totalhp
+            pbChangeForm(1,_INTL("{1} continues the adventure!",pbThis))
+            pbChangeTypes(species_data.id)
+            setDefaultAvatarMoveset(pokemon) if boss?
+            resetMoves
+            battle.scene.reviveBattler(index)
+            hideMyAbilitySplash
+        end
     end
 
     #=============================================================================
