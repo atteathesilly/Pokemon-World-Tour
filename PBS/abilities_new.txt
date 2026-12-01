@@ -888,6 +888,10 @@ Description = Completely protects allies from foes' multi-target moves.
 Name = Gauss Aftershock
 Description = Pokémon that swap in for this have their Speed raised and their PP fully restored.
 #-------------------------------
+[GHOSTLYWINGS]
+Name = Ghostly Wings
+Description = Flying-type moves become Ghost-type and power up by 30%.
+#-------------------------------
 [GILD]
 Name = Gild
 Description = Turns the held item of a Pokémon it hits into gold coins for you to take.
@@ -2001,7 +2005,7 @@ Description = Speed is raised each turn. Speed is reset when hit, but the attack
 #-------------------------------
 [SPIRITOFADVENTURE]
 Name = Spirit of Adventure
-Description = When the Pokémon faints, it is revived in a new form. Ability becomes Feather Coat.
+Description = When the Pokémon faints, it is revived in a new form. Ability becomes Ghostly Wings.
 Flags = Immutable
 #-------------------------------
 [SPOONFED]

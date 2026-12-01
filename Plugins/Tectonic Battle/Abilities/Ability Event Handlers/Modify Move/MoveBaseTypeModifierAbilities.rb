@@ -52,6 +52,14 @@ BattleHandlers::MoveBaseTypeModifierAbility.add(:REFRIGERATE,
   }
 )
 
+BattleHandlers::MoveBaseTypeModifierAbility.add(:GHOSTLYWINGS,
+  proc { |ability, _user, move, type|
+      next if type != :FLYING || !GameData::Type.exists?(:GHOST)
+      move.powerBoost = true
+      next :GHOST
+  }
+)
+
 BattleHandlers::MoveBaseTypeModifierAbility.add(:ARCTICARIETTE,
     proc { |ability, _user, move, _type|
         next unless move.soundMove?

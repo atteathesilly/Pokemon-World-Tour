@@ -1185,7 +1185,7 @@ Abilities = AUTUMNAL
 FormName = Spirit
 Type1 = GHOST
 Type2 = FIGHTING
-Abilities = FEATHERCOAT
+Abilities = GHOSTLYWINGS
 #-------------------------------
 [BASCULIN,2]
 FormName = White-Striped
