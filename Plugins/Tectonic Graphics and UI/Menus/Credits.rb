@@ -6,6 +6,9 @@ manycrows
 Ace60
 Azeler
 CodeEden
+KameKami
+Tony Gunk
+Lucario574
 
 Major Contributors to Tectonic Engine
 Brickbat<s>Zinnia
